@@ -1,0 +1,56 @@
+{
+  "sha256": "624ecb6c9229cf62bd3b8f65d23a2b132760e6bada458aa46eee134a313840c4",
+  "rows": 58596,
+  "numeric_features": 55,
+  "constant_features": [
+    "pslist.nprocs64bit",
+    "handles.nport",
+    "svcscan.interactive_process_services"
+  ],
+  "missing_values": 0,
+  "rows_per_class": {
+    "Benign": 29298,
+    "Malware": 29298
+  },
+  "malware_files": 2906,
+  "median_dumps_per_malware_file": 10,
+  "files_per_family": {
+    "Ransomware-Ako": 200,
+    "Ransomware-Conti": 200,
+    "Ransomware-Maze": 176,
+    "Ransomware-Pysa": 192,
+    "Ransomware-Shade": 229,
+    "Spyware-180solutions": 200,
+    "Spyware-CWS": 200,
+    "Spyware-Gator": 216,
+    "Spyware-TIBS": 141,
+    "Spyware-Transponder": 195,
+    "Trojan-Emotet": 200,
+    "Trojan-Reconyc": 157,
+    "Trojan-Refroso": 200,
+    "Trojan-Scar": 200,
+    "Trojan-Zeus": 200
+  },
+  "rows_per_family": {
+    "Spyware-Transponder": 2410,
+    "Spyware-Gator": 2200,
+    "Ransomware-Shade": 2128,
+    "Ransomware-Ako": 2000,
+    "Spyware-180solutions": 2000,
+    "Spyware-CWS": 2000,
+    "Trojan-Refroso": 2000,
+    "Trojan-Scar": 2000,
+    "Ransomware-Conti": 1988,
+    "Trojan-Emotet": 1967,
+    "Ransomware-Maze": 1958,
+    "Trojan-Zeus": 1950,
+    "Ransomware-Pysa": 1717,
+    "Trojan-Reconyc": 1570,
+    "Spyware-TIBS": 1410
+  },
+  "rows_with_consistent_averages": {
+    "Benign": 2422,
+    "Malware": 29298
+  },
+  "duplicate_feature_rows": 569
+}
