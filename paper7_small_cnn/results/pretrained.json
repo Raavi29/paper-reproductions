@@ -1,0 +1,25 @@
+{
+  "desync0": {
+    "traces_needed": 94,
+    "mean_rank_after_100": 0.78,
+    "weights": 16960
+  },
+  "desync50": {
+    "traces_needed": 147,
+    "mean_rank_after_100": 2.56,
+    "weights": 87279
+  },
+  "desync100": {
+    "traces_needed": 139,
+    "mean_rank_after_100": 2.17,
+    "weights": 142044
+  },
+  "desync50_lined_up_small_network": {
+    "traces_needed": 107,
+    "mean_rank_after_100": 1.24
+  },
+  "desync100_lined_up_small_network": {
+    "traces_needed": 115,
+    "mean_rank_after_100": 1.49
+  }
+}

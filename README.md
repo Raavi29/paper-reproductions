@@ -10,6 +10,7 @@ Rebuilding published results in security and forensics machine learning, on publ
 | 4 | Anderson and Roth 2018, EMBER malware data | | Not started |
 | 5 | Davies et al. 2021, Differential Area Analysis for ransomware | [paper5_daa](paper5_daa/README.md) | Done. 99.87% against the paper's 99.96%, but 5 of 22 ransomware families it never saw get through |
 | 6 | Mirsky et al. 2018, Kitsune network intrusion detection | [paper6_kitsune](paper6_kitsune/README.md) | Done, one check left. Matches a published re-test (88.2% caught), and shows that its attack labels also cover 63,257 normal packets |
+| 7 | Zaid et al. 2020, small CNNs for side-channel attacks | [paper7_small_cnn](paper7_small_cnn/README.md) | Done. A network 3,900 times smaller than the one in Paper 3 finds the key in 94 traces. With traces lined up first, it also handles shifts it never trained on |
 
 ## Method for every paper
 

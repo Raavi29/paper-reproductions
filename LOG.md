@@ -41,6 +41,12 @@ Newest first. One entry per working day: what was done, what surprised us, what 
 - Looked at what Kitsune misses. It is mostly normal traffic from other devices, which goes on at the same rate after the infection. With better labels Kitsune beats the packet count, and a rule that counts addresses per sender does as well as Kitsune.
 - Still to do: compare our reading of the labels with the official file.
 
+**Paper 7**
+- The full paper is behind a bot check, so worked from the abstract, the authors' code and papers that quote it.
+- The authors' three trained networks load and work: 94, 147 and 139 traces.
+- Our own training of the smallest one failed 4 times out of 4 with their learning rate, and worked 3 times out of 5 with a lower one.
+- Extension: lined up the shifted traces and gave them to the smallest network. 107 and 115 traces, better than the networks made for those shifts. The first try failed because the gaps were filled with a repeated value. The average trace works.
+
 **Next**
 - Compare the MalMem CSV with the official download.
 - Paper 4 (EMBER, 2017 data only).

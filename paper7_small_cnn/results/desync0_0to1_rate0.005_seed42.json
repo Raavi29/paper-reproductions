@@ -1,0 +1,16 @@
+{
+  "weights": 16960,
+  "input_scaling": "0to1",
+  "top_learning_rate": 0.005,
+  "seed": 42,
+  "held_out_loss_last": 5.549,
+  "traces_needed": null,
+  "mean_rank": {
+    "100": 129.89,
+    "500": 147.31,
+    "1000": 154.43,
+    "2000": 174.52,
+    "5000": 212.27
+  },
+  "accuracy": 0.0035
+}
