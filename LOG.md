@@ -47,6 +47,11 @@ Newest first. One entry per working day: what was done, what surprised us, what 
 - Our own training of the smallest one failed 4 times out of 4 with their learning rate, and worked 3 times out of 5 with a lower one.
 - Extension: lined up the shifted traces and gave them to the smallest network. 107 and 115 traces, better than the networks made for those shifts. The first try failed because the gaps were filled with a repeated value. The average trace works.
 
+**Paper 8**
+- The trained networks are inside the authors' PyPI package. Took the weights out and checked the outputs against the old Keras code: identical.
+- Six scenarios on 6,468 blocks from govdocs1. "JPG or not" and "11 groups" match the paper, the others are lower. The mix of file types decides the score, and the paper does not give its mix.
+- Extension: 1,600 blocks from ransomware-encrypted files. FiFTy calls them 7z or HEIC. A small classifier on its probabilities tells encrypted from compressed blocks in 90% of cases, chi-square in 78%.
+
 **Paper 9**
 - Used the session files from a public re-implementation. The normal session counts are the paper's.
 - Six training runs (10 and 100 rounds, three seeds each): F1 0.83 to 0.96. The paper reports 0.96, and its own counts give 0.953.

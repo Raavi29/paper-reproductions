@@ -1,0 +1,51 @@
+{
+  "blocks": {
+    "zip": 200,
+    "7z": 200,
+    "rar": 200,
+    "gz": 200,
+    "docx": 200,
+    "jpg": 200,
+    "png": 200,
+    "mp4": 200,
+    "RYUK": 400,
+    "SODINOKIBI": 400,
+    "WANNACRY": 400,
+    "MAZE": 400
+  },
+  "answers_for_encrypted_blocks": {
+    "7z": 756,
+    "heic": 452,
+    "djvu": 154,
+    "mov": 65,
+    "deb": 54,
+    "dmg": 46,
+    "exe": 15,
+    "rpm": 14
+  },
+  "encrypted_blocks_called_an_archive": 0.5494,
+  "average_top_probability_on_encrypted": 0.1561,
+  "chi_square_limit": 310.9,
+  "looks_random_by_chi_square": {
+    "zip": 0.59,
+    "7z": 0.635,
+    "rar": 0.905,
+    "gz": 0.57,
+    "docx": 0.2,
+    "jpg": 0.0,
+    "png": 0.155,
+    "mp4": 0.04,
+    "RYUK": 0.985,
+    "SODINOKIBI": 0.9875,
+    "WANNACRY": 0.995,
+    "MAZE": 0.9925
+  },
+  "auc_encrypted_against_compressed": {
+    "chi-square": 0.8606,
+    "FiFTy probabilities": 0.9443
+  },
+  "accuracy_encrypted_against_compressed": {
+    "chi-square": 0.7773,
+    "FiFTy probabilities": 0.9041
+  }
+}

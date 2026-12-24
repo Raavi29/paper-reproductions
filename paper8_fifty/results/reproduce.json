@@ -1,0 +1,640 @@
+{
+  "blocks": {
+    "csv": 500,
+    "gif": 500,
+    "gz": 500,
+    "html": 500,
+    "jpg": 500,
+    "log": 500,
+    "xls": 500,
+    "ppt": 500,
+    "doc": 500,
+    "rtf": 487,
+    "pdf": 500,
+    "png": 481,
+    "txt": 500
+  },
+  "share_of_disk": {
+    "csv": 0.0086,
+    "gif": 0.0038,
+    "gz": 0.009,
+    "html": 0.0307,
+    "jpg": 0.0178,
+    "log": 0.0062,
+    "xls": 0.135,
+    "ppt": 0.1548,
+    "doc": 0.104,
+    "rtf": 0.0005,
+    "pdf": 0.3335,
+    "png": 0.0005,
+    "txt": 0.1957
+  },
+  "scenario_1": {
+    "accuracy_equal_types": 0.3646,
+    "accuracy_by_disk_space": 0.316,
+    "by_type": {
+      "csv": {
+        "right": 0.874,
+        "most_common_answers": {
+          "csv": 437,
+          "json": 57,
+          "sqlite": 4
+        }
+      },
+      "gif": {
+        "right": 0.99,
+        "most_common_answers": {
+          "gif": 495,
+          "ppt": 2,
+          "flac": 2
+        }
+      },
+      "gz": {
+        "right": 0.072,
+        "most_common_answers": {
+          "apk": 118,
+          "pkg": 69,
+          "epub": 47
+        }
+      },
+      "html": {
+        "right": 0.55,
+        "most_common_answers": {
+          "html": 275,
+          "md": 77,
+          "mach-o": 30
+        }
+      },
+      "jpg": {
+        "right": 0.172,
+        "most_common_answers": {
+          "pdf": 98,
+          "jpg": 86,
+          "orf": 60
+        }
+      },
+      "log": {
+        "right": 0.152,
+        "most_common_answers": {
+          "csv": 202,
+          "log": 76,
+          "eps": 70
+        }
+      },
+      "xls": {
+        "right": 0.65,
+        "most_common_answers": {
+          "xls": 325,
+          "apk": 40,
+          "dll": 31
+        }
+      },
+      "ppt": {
+        "right": 0.298,
+        "most_common_answers": {
+          "ppt": 149,
+          "jpg": 43,
+          "doc": 31
+        }
+      },
+      "doc": {
+        "right": 0.3,
+        "most_common_answers": {
+          "doc": 150,
+          "ppt": 72,
+          "dll": 45
+        }
+      },
+      "rtf": {
+        "right": 0.2053,
+        "most_common_answers": {
+          "tex": 373,
+          "rtf": 100,
+          "eps": 4
+        }
+      },
+      "pdf": {
+        "right": 0.328,
+        "most_common_answers": {
+          "pdf": 164,
+          "ai": 45,
+          "ppt": 25
+        }
+      },
+      "png": {
+        "right": 0.104,
+        "most_common_answers": {
+          "ppt": 139,
+          "apk": 71,
+          "pptx": 55
+        }
+      },
+      "txt": {
+        "right": 0.044,
+        "most_common_answers": {
+          "wav": 136,
+          "eps": 61,
+          "ai": 58
+        }
+      }
+    }
+  },
+  "scenario_2": {
+    "accuracy_equal_types": 0.5812,
+    "accuracy_by_disk_space": 0.448,
+    "by_type": {
+      "csv": {
+        "right": 0.964,
+        "most_common_answers": {
+          "hr": 482,
+          "vec": 18
+        }
+      },
+      "gif": {
+        "right": 0.984,
+        "most_common_answers": {
+          "bmp": 492,
+          "aud": 7,
+          "arc": 1
+        }
+      },
+      "gz": {
+        "right": 0.51,
+        "most_common_answers": {
+          "arc": 255,
+          "off": 68,
+          "pub": 53
+        }
+      },
+      "html": {
+        "right": 0.824,
+        "most_common_answers": {
+          "hr": 412,
+          "vec": 40,
+          "exe": 26
+        }
+      },
+      "jpg": {
+        "right": 0.224,
+        "most_common_answers": {
+          "raw": 152,
+          "off": 136,
+          "bmp": 112
+        }
+      },
+      "log": {
+        "right": 0.688,
+        "most_common_answers": {
+          "hr": 344,
+          "off": 94,
+          "vec": 59
+        }
+      },
+      "xls": {
+        "right": 0.586,
+        "most_common_answers": {
+          "off": 293,
+          "exe": 139,
+          "oth": 31
+        }
+      },
+      "ppt": {
+        "right": 0.374,
+        "most_common_answers": {
+          "off": 187,
+          "arc": 94,
+          "bmp": 62
+        }
+      },
+      "doc": {
+        "right": 0.406,
+        "most_common_answers": {
+          "off": 203,
+          "exe": 101,
+          "arc": 56
+        }
+      },
+      "rtf": {
+        "right": 0.9774,
+        "most_common_answers": {
+          "hr": 476,
+          "exe": 8,
+          "vec": 3
+        }
+      },
+      "pdf": {
+        "right": 0.296,
+        "most_common_answers": {
+          "pub": 148,
+          "vec": 83,
+          "off": 70
+        }
+      },
+      "png": {
+        "right": 0.1123,
+        "most_common_answers": {
+          "off": 195,
+          "arc": 167,
+          "bmp": 54
+        }
+      },
+      "txt": {
+        "right": 0.61,
+        "most_common_answers": {
+          "hr": 305,
+          "vec": 168,
+          "oth": 13
+        }
+      }
+    }
+  },
+  "scenario_3": {
+    "accuracy_equal_types": 0.7556,
+    "accuracy_by_disk_space": 0.6328,
+    "by_type": {
+      "csv": {
+        "right": 1.0,
+        "most_common_answers": {
+          "oth": 500
+        }
+      },
+      "gif": {
+        "right": 0.998,
+        "most_common_answers": {
+          "gif": 499,
+          "oth": 1
+        }
+      },
+      "gz": {
+        "right": 0.34,
+        "most_common_answers": {
+          "oth": 170,
+          "ogv": 85,
+          "tiff": 79
+        }
+      },
+      "html": {
+        "right": 0.996,
+        "most_common_answers": {
+          "oth": 498,
+          "3fr": 2
+        }
+      },
+      "jpg": {
+        "right": 0.63,
+        "most_common_answers": {
+          "jpg": 315,
+          "orf": 51,
+          "oth": 46
+        }
+      },
+      "log": {
+        "right": 1.0,
+        "most_common_answers": {
+          "oth": 500
+        }
+      },
+      "xls": {
+        "right": 0.988,
+        "most_common_answers": {
+          "oth": 494,
+          "nef": 2,
+          "avi": 1
+        }
+      },
+      "ppt": {
+        "right": 0.348,
+        "most_common_answers": {
+          "oth": 174,
+          "jpg": 104,
+          "png": 102
+        }
+      },
+      "doc": {
+        "right": 0.476,
+        "most_common_answers": {
+          "oth": 238,
+          "jpg": 84,
+          "png": 56
+        }
+      },
+      "rtf": {
+        "right": 1.0,
+        "most_common_answers": {
+          "oth": 487
+        }
+      },
+      "pdf": {
+        "right": 0.412,
+        "most_common_answers": {
+          "oth": 206,
+          "jpg": 66,
+          "png": 62
+        }
+      },
+      "png": {
+        "right": 0.6403,
+        "most_common_answers": {
+          "png": 308,
+          "oth": 108,
+          "ogv": 36
+        }
+      },
+      "txt": {
+        "right": 0.994,
+        "most_common_answers": {
+          "oth": 497,
+          "orf": 1,
+          "tiff": 1
+        }
+      }
+    }
+  },
+  "scenario_4": {
+    "accuracy_equal_types": 0.8099,
+    "accuracy_by_disk_space": 0.6961,
+    "by_type": {
+      "csv": {
+        "right": 1.0,
+        "most_common_answers": {
+          "oth": 500
+        }
+      },
+      "gif": {
+        "right": 1.0,
+        "most_common_answers": {
+          "5_bmps": 500
+        }
+      },
+      "gz": {
+        "right": 0.674,
+        "most_common_answers": {
+          "oth": 337,
+          "5_bmps": 108,
+          "vid": 38
+        }
+      },
+      "html": {
+        "right": 0.942,
+        "most_common_answers": {
+          "oth": 471,
+          "5_bmps": 18,
+          "jpg": 6
+        }
+      },
+      "jpg": {
+        "right": 0.72,
+        "most_common_answers": {
+          "jpg": 360,
+          "raw": 102,
+          "oth": 24
+        }
+      },
+      "log": {
+        "right": 1.0,
+        "most_common_answers": {
+          "oth": 500
+        }
+      },
+      "xls": {
+        "right": 0.996,
+        "most_common_answers": {
+          "oth": 498,
+          "raw": 2
+        }
+      },
+      "ppt": {
+        "right": 0.446,
+        "most_common_answers": {
+          "oth": 223,
+          "jpg": 125,
+          "5_bmps": 108
+        }
+      },
+      "doc": {
+        "right": 0.598,
+        "most_common_answers": {
+          "oth": 299,
+          "jpg": 105,
+          "5_bmps": 76
+        }
+      },
+      "rtf": {
+        "right": 1.0,
+        "most_common_answers": {
+          "oth": 487
+        }
+      },
+      "pdf": {
+        "right": 0.506,
+        "most_common_answers": {
+          "oth": 253,
+          "jpg": 101,
+          "5_bmps": 65
+        }
+      },
+      "png": {
+        "right": 0.6528,
+        "most_common_answers": {
+          "5_bmps": 314,
+          "oth": 142,
+          "vid": 22
+        }
+      },
+      "txt": {
+        "right": 0.994,
+        "most_common_answers": {
+          "oth": 497,
+          "jpg": 1,
+          "raw": 1
+        }
+      }
+    }
+  },
+  "scenario_5": {
+    "accuracy_equal_types": 0.9257,
+    "accuracy_by_disk_space": 0.8829,
+    "by_type": {
+      "csv": {
+        "right": 1.0,
+        "most_common_answers": {
+          "oth": 500
+        }
+      },
+      "gif": {
+        "right": 1.0,
+        "most_common_answers": {
+          "oth": 500
+        }
+      },
+      "gz": {
+        "right": 0.998,
+        "most_common_answers": {
+          "oth": 499,
+          "jpg": 1
+        }
+      },
+      "html": {
+        "right": 1.0,
+        "most_common_answers": {
+          "oth": 500
+        }
+      },
+      "jpg": {
+        "right": 0.634,
+        "most_common_answers": {
+          "jpg": 317,
+          "oth": 183
+        }
+      },
+      "log": {
+        "right": 1.0,
+        "most_common_answers": {
+          "oth": 500
+        }
+      },
+      "xls": {
+        "right": 0.994,
+        "most_common_answers": {
+          "oth": 497,
+          "jpg": 3
+        }
+      },
+      "ppt": {
+        "right": 0.756,
+        "most_common_answers": {
+          "oth": 378,
+          "jpg": 122
+        }
+      },
+      "doc": {
+        "right": 0.808,
+        "most_common_answers": {
+          "oth": 404,
+          "jpg": 96
+        }
+      },
+      "rtf": {
+        "right": 1.0,
+        "most_common_answers": {
+          "oth": 487
+        }
+      },
+      "pdf": {
+        "right": 0.844,
+        "most_common_answers": {
+          "oth": 422,
+          "jpg": 78
+        }
+      },
+      "png": {
+        "right": 1.0,
+        "most_common_answers": {
+          "oth": 481
+        }
+      },
+      "txt": {
+        "right": 1.0,
+        "most_common_answers": {
+          "oth": 500
+        }
+      }
+    }
+  },
+  "scenario_6": {
+    "accuracy_equal_types": 0.7541,
+    "accuracy_by_disk_space": 0.7178,
+    "by_type": {
+      "csv": {
+        "right": 0.65,
+        "most_common_answers": {
+          "oth": 325,
+          "jpg": 175
+        }
+      },
+      "gif": {
+        "right": 1.0,
+        "most_common_answers": {
+          "oth": 500
+        }
+      },
+      "gz": {
+        "right": 0.992,
+        "most_common_answers": {
+          "oth": 496,
+          "jpg": 4
+        }
+      },
+      "html": {
+        "right": 0.528,
+        "most_common_answers": {
+          "oth": 264,
+          "jpg": 236
+        }
+      },
+      "jpg": {
+        "right": 0.688,
+        "most_common_answers": {
+          "jpg": 344,
+          "oth": 156
+        }
+      },
+      "log": {
+        "right": 0.732,
+        "most_common_answers": {
+          "oth": 366,
+          "jpg": 134
+        }
+      },
+      "xls": {
+        "right": 0.75,
+        "most_common_answers": {
+          "oth": 375,
+          "jpg": 125
+        }
+      },
+      "ppt": {
+        "right": 0.692,
+        "most_common_answers": {
+          "oth": 346,
+          "jpg": 154
+        }
+      },
+      "doc": {
+        "right": 0.612,
+        "most_common_answers": {
+          "oth": 306,
+          "jpg": 194
+        }
+      },
+      "rtf": {
+        "right": 0.653,
+        "most_common_answers": {
+          "oth": 318,
+          "jpg": 169
+        }
+      },
+      "pdf": {
+        "right": 0.71,
+        "most_common_answers": {
+          "oth": 355,
+          "jpg": 145
+        }
+      },
+      "png": {
+        "right": 0.9938,
+        "most_common_answers": {
+          "oth": 478,
+          "jpg": 3
+        }
+      },
+      "txt": {
+        "right": 0.802,
+        "most_common_answers": {
+          "oth": 401,
+          "jpg": 99
+        }
+      }
+    }
+  }
+}
