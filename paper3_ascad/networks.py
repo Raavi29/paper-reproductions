@@ -55,12 +55,13 @@ def cnn_best(samples, shrink):
     return keras.Sequential(stack)
 
 
-def train(kind, desync, shrink=4, epochs=None, rate=1e-5, aligned=False):
-    keras.utils.set_random_seed(SEED)
+def train(kind, desync, shrink=4, epochs=None, rate=1e-5, aligned=False, seed=SEED):
+    keras.utils.set_random_seed(seed)
     epochs = epochs or {"mlp": 200, "cnn": 75}[kind]
     batch = {"mlp": 100, "cnn": 200}[kind]
     name = f"{kind}_desync{desync}" + (f"_shrink{shrink}" if kind == "cnn" else "")
     name += "_realigned" * aligned + f"_lr{rate:g}_epochs{epochs}"
+    name += f"_seed{seed}" * (seed != SEED)
 
     prof, attack = load(desync)
     grade = None
@@ -82,8 +83,10 @@ def train(kind, desync, shrink=4, epochs=None, rate=1e-5, aligned=False):
         ],
     )
     probs = model.predict(attack["x"].reshape(shape), batch_size=1000, verbose=0)
+    np.save(DATA_DIR / f"{name}_attack_probs.npy", probs)
     result = {
         "weights": model.count_params(),
+        "seed": seed,
         "epochs": epochs,
         "learning_rate": rate,
         "held_out_loss_last": round(history.history["val_loss"][-1], 4),
@@ -104,5 +107,6 @@ if __name__ == "__main__":
     ap.add_argument("--epochs", type=int)
     ap.add_argument("--rate", type=float, default=1e-5)
     ap.add_argument("--realign", action="store_true")
+    ap.add_argument("--seed", type=int, default=SEED)
     a = ap.parse_args()
-    train(a.kind, a.desync, a.shrink, a.epochs, a.rate, a.realign)
+    train(a.kind, a.desync, a.shrink, a.epochs, a.rate, a.realign, a.seed)

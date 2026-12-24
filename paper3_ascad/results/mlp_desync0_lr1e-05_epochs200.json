@@ -1,0 +1,16 @@
+{
+  "weights": 352456,
+  "epochs": 200,
+  "learning_rate": 1e-05,
+  "held_out_loss_last": 5.6252,
+  "guessing_loss": 5.5452,
+  "traces_needed": 3901,
+  "mean_rank": {
+    "100": 85.68,
+    "500": 45.88,
+    "1000": 20.15,
+    "2000": 7.88,
+    "5000": 0.23
+  },
+  "accuracy": 0.0039
+}

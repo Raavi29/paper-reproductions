@@ -20,7 +20,7 @@ def key_scores(log_probs, part):
     return np.take_along_axis(log_probs, outputs.astype(int), axis=1)
 
 
-def mean_rank(log_probs, part, traces=2000, repeats=100):
+def mean_rank(log_probs, part, traces=5000, repeats=100):
     """Average rank after 1, 2, ... traces, over random picks of attack traces."""
     scores = key_scores(log_probs, part).astype(np.float64)
     right = int(part["key"][0, BYTE])
@@ -41,10 +41,10 @@ def traces_needed(ranks, below=1.0):
     return None if above[-1] == len(ranks) - 1 else int(above[-1]) + 2
 
 
-def summary(log_probs, part, traces=2000):
+def summary(log_probs, part, traces=5000):
     ranks = mean_rank(log_probs, part, traces)
     return {
         "traces_needed": traces_needed(ranks),
-        "mean_rank": {str(n): round(float(ranks[n - 1]), 2) for n in (100, 500, 1000, traces)},
+        "mean_rank": {str(n): round(float(ranks[n - 1]), 2) for n in (100, 500, 1000, 2000, traces)},
         "accuracy": round(float((log_probs.argmax(axis=1) == part["y"]).mean()), 4),
     }
