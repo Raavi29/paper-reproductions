@@ -8,6 +8,7 @@ Rebuilding published results in security and forensics machine learning, on publ
 | 2 | Hirano et al. 2022, RanSAP ransomware disk access patterns | [paper2_ransap](paper2_ransap/README.md) | Done on one of the four disks. Matches the paper closely (0.942 against 0.941 on new ransomware builds) |
 | 3 | Prouff et al. 2018, ASCAD side-channel analysis | [paper3_ascad](paper3_ascad/README.md) | Done. Lining the traces up first lets the classic attack find the key in about 300 traces, where the authors' own CNN fails after 5,000 |
 | 4 | Anderson and Roth 2018, EMBER malware data | | Not started |
+| 5 | Davies et al. 2021, Differential Area Analysis for ransomware | [paper5_daa](paper5_daa/README.md) | Done. 99.87% against the paper's 99.96%, but 5 of 22 ransomware families it never saw get through |
 
 ## Method for every paper
 

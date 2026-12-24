@@ -1,12 +1,15 @@
 # Python 3.12. Exact versions, so a rerun gives the same numbers.
-h5py==3.14.0            # paper 3
+h5py==3.14.0            # papers 3, 7 and 8
 joblib==1.6.0
-keras==3.16.0           # paper 3
+keras==3.16.0           # papers 3, 7, 8 and 9
+llvmlite==0.50.0        # paper 6
 matplotlib==3.11.2
+numba==0.68.1           # paper 6
 numpy==2.5.5
 pandas==3.1.2
 pytest==9.2.0
+requests==2.34.2        # papers 3 and 5, reads parts of big web files
 scikit-learn==1.10.0
 scipy==1.18.1
-tensorflow-cpu==2.22.1  # paper 3
+tensorflow-cpu==2.22.1  # papers 3, 7, 8 and 9
 threadpoolctl==3.8.0

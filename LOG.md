@@ -27,6 +27,13 @@ Newest first. One entry per working day: what was done, what surprised us, what 
 - Extension: lined the traces up by sliding an average trace along each one. The template attack then needs 309 and 299 traces at shifts 50 and 100.
 - Wrote the claims table and the report.
 
+**Paper 5**
+- Picked more papers: DAA for ransomware (5), Kitsune (6), small side-channel CNNs (7), FiFTy (8) and DeepLog (9).
+- Only the first 256 bytes of a file matter here, so wrote `remote_zip.py` calls that read just those bytes from zip files on the web. 100 govdocs1 archives and 59 NapierOne sets.
+- Accuracy 99.87%. False alarms are almost the same files as in the paper (12 PS, 12 SWF, 1 PDF). More misses: 68 against 5.
+- Checked the misses. Jigsaw left 9 of its 10 missed files untouched (same CRC as the originals). Phobos leaves readable content after its zeros.
+- Extension: 22 newer families. Cerber, Cuba, TeslaCrypt, Black Basta and RansomEXX get past it.
+
 **Next**
 - Compare the MalMem CSV with the official download.
 - Paper 4 (EMBER, 2017 data only).

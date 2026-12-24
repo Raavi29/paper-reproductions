@@ -1,0 +1,305 @@
+{
+  "families_in_the_paper": {
+    "BADRABBIT": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": -1.7
+    },
+    "NETWALKER": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": -0.3
+    },
+    "NOTPETYA": {
+      "files": 1000,
+      "called_encrypted": 0.968,
+      "median_area": 0.4
+    },
+    "PHOBOS": {
+      "files": 1000,
+      "called_encrypted": 0.966,
+      "median_area": 0.3
+    },
+    "RYUK": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": -0.4
+    },
+    "SODINOKIBI": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": -0.2
+    },
+    "WANNACRY": {
+      "files": 1000,
+      "called_encrypted": 0.998,
+      "median_area": 16.5
+    },
+    "WASTEDLOCKER": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": -0.1
+    }
+  },
+  "new_families": {
+    "AVOSLOCKER": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": -1.6
+    },
+    "BLACKBASTA": {
+      "files": 999,
+      "called_encrypted": 0.03,
+      "median_area": 466.6
+    },
+    "BLACKCAT": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": -0.4
+    },
+    "BLACKMATTER": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": 0.2
+    },
+    "CERBER": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 852.6
+    },
+    "CHIMERA": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": 0.1
+    },
+    "CLOP": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": -0.7
+    },
+    "CONTI": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": -0.9
+    },
+    "CRYPTOLOCKER": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": -2.3
+    },
+    "CUBA": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 1290.2
+    },
+    "DARKSIDE": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": 0.1
+    },
+    "DHARMA": {
+      "files": 1000,
+      "called_encrypted": 0.966,
+      "median_area": 0.6
+    },
+    "GANDCRAB": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": -1.0
+    },
+    "HELLOKITTY": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": -1.9
+    },
+    "JIGSAW": {
+      "files": 1000,
+      "called_encrypted": 0.99,
+      "median_area": -1.1
+    },
+    "LOCKBIT": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": -1.0
+    },
+    "LORENZ": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": -1.5
+    },
+    "MAZE": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": -0.1
+    },
+    "MEDUZALOCKER": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": -2.3
+    },
+    "RANSOMEXX": {
+      "files": 1000,
+      "called_encrypted": 0.31,
+      "median_area": 170.1
+    },
+    "SUNCRYPT": {
+      "files": 1000,
+      "called_encrypted": 1.0,
+      "median_area": -0.3
+    },
+    "TESLACRYPT": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 283.7
+    }
+  },
+  "types_in_the_paper": {
+    "docx": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 852.6
+    },
+    "xlsx": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 852.5
+    },
+    "7z": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 107.1
+    },
+    "7z encrypted": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 101.6
+    },
+    "rar": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 189.9
+    },
+    "zip": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 351.9
+    },
+    "zip encrypted": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 322.1
+    },
+    "tar": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 1129.6
+    }
+  },
+  "new_types": {
+    "gzip": {
+      "files": 1000,
+      "called_encrypted": 0.418,
+      "median_area": 62.3
+    },
+    "zlib": {
+      "files": 1000,
+      "called_encrypted": 0.353,
+      "median_area": 71.8
+    },
+    "pptx": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 855.7
+    },
+    "epub": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 295.2
+    },
+    "apk": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 105.1
+    },
+    "exe": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 785.8
+    },
+    "dll": {
+      "files": 1000,
+      "called_encrypted": 0.001,
+      "median_area": 710.7
+    },
+    "elf": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 781.0
+    },
+    "jpg": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 449.5
+    },
+    "png": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 232.2
+    },
+    "webp": {
+      "files": 998,
+      "called_encrypted": 0.1764,
+      "median_area": 92.8
+    },
+    "gif": {
+      "files": 978,
+      "called_encrypted": 0.138,
+      "median_area": 159.5
+    },
+    "mp3": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 445.3
+    },
+    "mp4": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 179.5
+    },
+    "mkv": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 380.3
+    },
+    "javascript": {
+      "files": 899,
+      "called_encrypted": 0.0,
+      "median_area": 461.6
+    },
+    "powershell": {
+      "files": 979,
+      "called_encrypted": 0.0,
+      "median_area": 437.1
+    },
+    "svg": {
+      "files": 999,
+      "called_encrypted": 0.0,
+      "median_area": 347.1
+    },
+    "docx with password": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 1046.9
+    },
+    "xlsx with password": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 1046.9
+    },
+    "pdf with password": {
+      "files": 1000,
+      "called_encrypted": 0.0,
+      "median_area": 159.9
+    }
+  }
+}
