@@ -60,7 +60,8 @@ Newest first. One entry per working day: what was done, what surprised us, what 
 
 **Next**
 - Compare the MalMem CSV with the official download.
-- Paper 4 (EMBER, 2017 data only).
+- Compare our labels for Paper 6 with the official file at archive.ics.uci.edu.
+- Paper 4 (EMBER, 2017 data only). The data is at ember.elastic.co, which we could not reach yet.
 
 ## 2026-12-23
 
