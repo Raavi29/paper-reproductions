@@ -34,6 +34,13 @@ Newest first. One entry per working day: what was done, what surprised us, what 
 - Checked the misses. Jigsaw left 9 of its 10 missed files untouched (same CRC as the originals). Phobos leaves readable content after its zeros.
 - Extension: 22 newer families. Cerber, Cuba, TeslaCrypt, Black Basta and RansomEXX get past it.
 
+**Paper 6**
+- The authors' Python code would need hours for 764,137 packets. Rewrote the feature part with numba (13 seconds) and checked it against their output on the first 15,000 packets.
+- Their code gives 100 features, the paper says 115.
+- Got the numbers of the 2022 re-test (Arp et al.) for Kitsune and for the simple packet count.
+- Looked at what Kitsune misses. It is mostly normal traffic from other devices, which goes on at the same rate after the infection. With better labels Kitsune beats the packet count, and a rule that counts addresses per sender does as well as Kitsune.
+- Still to do: compare our reading of the labels with the official file.
+
 **Next**
 - Compare the MalMem CSV with the official download.
 - Paper 4 (EMBER, 2017 data only).
