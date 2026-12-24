@@ -1,4 +1,4 @@
-"""Draw results/ranks.png. Run extension.py and networks.py first."""
+"""Draw results/ranks.png. Run pretrained.py first."""
 from pathlib import Path
 
 import matplotlib
@@ -16,7 +16,7 @@ OUT = Path(__file__).parent / "results" / "ranks.png"
 INK, SOFT, GRID = "#191919", "#666666", "#e6e6e6"
 SERIES = {  # name: colour
     "Template attack": "#257de0",
-    "CNN, 4 times narrower than the paper's": "#f47230",
+    "The authors' own trained CNN": "#f47230",
     "Template attack after lining traces up": "#00b894",
 }
 
@@ -28,10 +28,10 @@ def template_ranks(prof, attack, components):
 
 def curves(desync):
     prof, attack = load(desync)
-    probs = np.load(DATA_DIR / f"cnn_desync{desync}_shrink4_lr1e-05_epochs75_attack_probs.npy")
+    probs = np.load(DATA_DIR / f"cnn_desync{desync}_anssi_attack_probs.npy")
     out = {
         "Template attack": template_ranks(prof, attack, COMPONENTS[desync]),
-        "CNN, 4 times narrower than the paper's": mean_rank(np.log(probs + 1e-36), attack),
+        "The authors' own trained CNN": mean_rank(np.log(probs + 1e-36), attack),
     }
     if desync:
         prof, attack, _ = realign(prof, attack)

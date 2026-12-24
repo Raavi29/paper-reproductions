@@ -22,13 +22,13 @@ Newest first. One entry per working day: what was done, what surprised us, what 
 - Checked the data first: labels are right, there is only one key in the whole database, and the shifted files are exact moved copies.
 - Template attack: 314 traces with no shift, 4,772 with shift 50, fails with shift 100. Same pattern as the paper.
 - MLP with 3 seeds and no shift: 3,901 traces, 3,328 traces, and not found. It fails with shifts.
-- The paper's CNN takes about 5 hours per run without a GPU. A copy 4 times narrower never learned anything, even with no shift, so the paper's main claim is still untested.
+- The paper's CNN takes about 5 hours per run without a GPU. A copy 4 times narrower never learned anything, even with no shift.
+- So tested the networks the authors trained and published. Their CNN needs 441 traces with no shift and gets close but not there with shifts (rank 4.8 and 15 after 5,000 traces).
 - Extension: lined the traces up by sliding an average trace along each one. The template attack then needs 309 and 299 traces at shifts 50 and 100.
 - Wrote the claims table and the report.
 
 **Next**
 - Compare the MalMem CSV with the official download.
-- Paper 3: run ANSSI's own trained CNN, or train the full one on a GPU (`networks cnn 100 --shrink 1`).
 - Paper 4 (EMBER, 2017 data only).
 
 ## 2026-12-23

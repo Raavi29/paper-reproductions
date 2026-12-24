@@ -17,18 +17,22 @@ The numbers are attack traces needed to find the key byte, so lower is better. W
 
 | Attack | No shift | Shift up to 50 | Shift up to 100 |
 |---|---|---|---|
-| Template attack, the classic method | 314 | 4,772 | not found |
-| MLP, the paper's simple network | 3,901 and 3,328 with two seeds, not found with a third | not found | not found |
-| CNN, 4 times narrower than the paper's | not found | not found | not found |
+| Template attack, the classic method | 314 | 4,772 | not found (rank 44) |
+| MLP, the paper's simple network, trained by the authors | 715 | not found (rank 161) | not found (rank 210) |
+| CNN, the paper's best network, trained by the authors | 441 | not found (rank 4.8) | not found (rank 15) |
 | **Extension:** line the traces up, then template attack | 314 (nothing to line up) | **309** | **299** |
+
+The rank is how many wrong keys still score above the right one after 5,000 traces. 0 means found, about 128 is pure guessing.
 
 ![Rank of the right key against the number of traces](results/ranks.png)
 
 The dashed line in the chart is pure guessing. An attack has found the key byte when its line reaches 0.
 
-- **The template attack behaves exactly as the paper says:** it works with no shift, survives a shift of 50 and fails at 100. A later review ([Panoff et al. 2022](https://arxiv.org/abs/2402.02299), Table 1) lists the same pattern.
-- **The MLP is weak here.** It finds the key with two random seeds (3,901 and 3,328 traces). With a third seed the right key is still at rank 7.6 after 5,000 traces. It also memorises: from about epoch 20 its loss on held-out traces gets worse, not better. The paper says it saw no overfitting at 200 epochs, but in a different, easier test (Section 3.3.4).
-- **We could not test the paper's main claim,** that its CNN beats everything on shifted traces. That network has 66.7 million weights and needs about 5 hours per run on this machine, which has no GPU. A copy with every layer 4 times narrower (4.4 million weights) never got past guessing, even with no shift. So it says nothing about the real network, only that shrinking it this much breaks it.
+- **The template attack behaves as the paper says:** it works with no shift, survives a shift of 50 and fails at 100. A later review ([Panoff et al. 2022](https://arxiv.org/abs/2402.02299), Table 1) lists the same pattern.
+- **The paper's main claim mostly holds.** It says the CNN beats every other model on shifted traces. With shift 100 it does, clearly. With shift 50 it beats the MLP by far, but our template attack does slightly better than the CNN.
+- **The MLP collapses with any shift,** also as the paper says.
+
+We used the authors' published networks because their CNN has 66.7 million weights and needs a GPU to train. We did train the MLP ourselves, and it came out weaker than theirs: 3,901 and 3,328 traces with two random seeds, and not found with a third (rank 7.6). Theirs learned from all 50,000 traces and ours from 45,000. We do not know if that explains the gap. A CNN with every layer 4 times narrower never got past guessing.
 
 ## Extension: is a neural network needed for shifted traces?
 
@@ -36,9 +40,9 @@ The shifted files are the same recordings moved left, so we tried moving them ba
 
 - 72% to 74% of traces land on exactly the right sample, and all of them within 2 samples.
 - The template attack then needs 309 traces (shift 50) and 299 (shift 100). With no shift at all it needs 314, so the shift stops mattering.
-- The MLP recovers to where it was without a shift. At shift 100 it goes from not found to 1,604 and 1,227 traces with two seeds, and the third seed still fails (rank 3.9 after 5,000).
+- Our own MLP recovers to where it was without a shift. At shift 100 it goes from not found to 1,604 and 1,227 traces with two seeds, and the third seed still fails (rank 3.9 after 5,000).
 
-Lining up traces is an old step in this field, not a new idea. The point is the comparison: on these files, the failure the paper shows for the classic attack goes away with 20 seconds of preparation. We did not find this comparison in the paper.
+Lining up traces is an old step in this field, not a new idea. The point is the comparison: on these files, 20 seconds of preparation makes the classic attack far better than the paper's best network at both shifts. We did not find this comparison in the paper.
 
 This does not show that CNNs are useless. The shift here is artificial and moves the whole trace in one piece. Real chips can add random delays in the middle of a trace, and then one move per trace is not enough.
 
@@ -51,20 +55,21 @@ This does not show that CNNs are useless. The shift here is artificial and moves
 ## Limits of this reproduction
 
 - There is one key in the whole database, the same for training and attack. A real attacker trains on another chip with another key, which is harder.
-- The networks used 45,000 training traces and kept 5,000 back. The paper does the same inside its 10-fold tests, but we trained once per setting and not 10 times.
+- We tested one published network per shift. Another training run could come out better or worse, as our three MLP runs show.
 - Only one key byte is attacked, as in the paper.
 - The paper draws its results as curves without printing the numbers, so we compare patterns and not exact trace counts.
 
 ## Run it
 
-The scripts download the three files (about 140 MB) and check them against ANSSI's SHA-256 values.
+The scripts download the three trace files (about 140 MB unpacked) and check them against ANSSI's SHA-256 values.
 
 ```
 python -m paper3_ascad.check_data
 python -m paper3_ascad.template          # about 10 seconds
 python -m paper3_ascad.extension         # about 1 minute
-python -m paper3_ascad.networks mlp 0    # about 9 minutes, then 50 and 100
-python -m paper3_ascad.networks cnn 100  # about 30 minutes, then 50 and 0
+python -m paper3_ascad.pretrained        # the authors' networks, downloads 1.4 GB
+python -m paper3_ascad.networks mlp 0    # train the MLP, about 9 minutes, then 50 and 100
+python -m paper3_ascad.networks cnn 100  # the narrow CNN, about 30 minutes
 python -m paper3_ascad.networks cnn 100 --shrink 1   # the full CNN, use a GPU
 python -m paper3_ascad.plot
 ```
