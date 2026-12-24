@@ -1,0 +1,22 @@
+{
+  "weights": 332256,
+  "seed": 44,
+  "epochs": 200,
+  "learning_rate": 1e-05,
+  "held_out_loss_last": 5.5852,
+  "guessing_loss": 5.5452,
+  "traces_needed": null,
+  "mean_rank": {
+    "100": 68.16,
+    "500": 29.96,
+    "1000": 17.31,
+    "2000": 12.71,
+    "5000": 3.92
+  },
+  "accuracy": 0.0042,
+  "alignment": {
+    "exactly_right": 0.735,
+    "within_2_samples": 1.0,
+    "samples_left": 599
+  }
+}

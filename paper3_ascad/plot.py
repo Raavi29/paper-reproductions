@@ -16,7 +16,7 @@ OUT = Path(__file__).parent / "results" / "ranks.png"
 INK, SOFT, GRID = "#191919", "#666666", "#e6e6e6"
 SERIES = {  # name: colour
     "Template attack": "#257de0",
-    "Small CNN": "#f47230",
+    "CNN, 4 times narrower than the paper's": "#f47230",
     "Template attack after lining traces up": "#00b894",
 }
 
@@ -31,7 +31,7 @@ def curves(desync):
     probs = np.load(DATA_DIR / f"cnn_desync{desync}_shrink4_lr1e-05_epochs75_attack_probs.npy")
     out = {
         "Template attack": template_ranks(prof, attack, COMPONENTS[desync]),
-        "Small CNN": mean_rank(np.log(probs + 1e-36), attack),
+        "CNN, 4 times narrower than the paper's": mean_rank(np.log(probs + 1e-36), attack),
     }
     if desync:
         prof, attack, _ = realign(prof, attack)
@@ -46,7 +46,7 @@ def draw():
     for ax, desync in zip(axes, (0, 50, 100)):
         for name, ranks in curves(desync).items():
             n = np.arange(1, len(ranks) + 1)
-            (handles[name],) = ax.plot(n, ranks, color=SERIES[name], linewidth=2, label=name)
+            (handles[name],) = ax.plot(n, ranks, color=SERIES[name], linewidth=2, label=name, clip_on=False)
         ax.axhline(127.5, color=SOFT, linewidth=1, linestyle=(0, (4, 3)))
         ax.set_title(
             "No shift" if not desync else f"Random shift up to {desync}",
@@ -63,7 +63,7 @@ def draw():
             ax.spines[side].set_visible(False)
         ax.spines["bottom"].set_color(GRID)
         ax.set_xlabel("Attack traces used", color=SOFT)
-    axes[0].text(4950, 130, "pure guessing", color=SOFT, ha="right", va="bottom", fontsize=9)
+    axes[0].text(4950, 124, "pure guessing", color=SOFT, ha="right", va="top", fontsize=9)
     axes[0].set_ylabel("Wrong keys ranked above\nthe right one (average)", color=SOFT)
     order = [n for n in SERIES if n in handles]
     fig.legend(

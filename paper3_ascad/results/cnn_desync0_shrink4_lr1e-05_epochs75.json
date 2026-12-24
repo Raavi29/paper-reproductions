@@ -1,0 +1,17 @@
+{
+  "weights": 4364576,
+  "seed": 42,
+  "epochs": 75,
+  "learning_rate": 1e-05,
+  "held_out_loss_last": 5.5556,
+  "guessing_loss": 5.5452,
+  "traces_needed": null,
+  "mean_rank": {
+    "100": 124.55,
+    "500": 126.09,
+    "1000": 131.54,
+    "2000": 140.65,
+    "5000": 141.9
+  },
+  "accuracy": 0.0029
+}

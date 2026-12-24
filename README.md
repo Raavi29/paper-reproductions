@@ -6,7 +6,7 @@ Rebuilding published results in security and forensics machine learning, on publ
 |---|---|---|---|
 | 1 | Carrier et al. 2022, malware detection from memory dumps | [paper1_malmem](paper1_malmem/README.md) | Done. 99.99% against the paper's 99.00%, but one yes/no question gets 99.62% |
 | 2 | Hirano et al. 2022, RanSAP ransomware disk access patterns | [paper2_ransap](paper2_ransap/README.md) | Done on one of the four disks. Matches the paper closely (0.942 against 0.941 on new ransomware builds) |
-| 3 | Prouff et al. 2018, ASCAD side-channel analysis | | Not started |
+| 3 | Prouff et al. 2018, ASCAD side-channel analysis | [paper3_ascad](paper3_ascad/README.md) | Done except the full-size CNN, which needs a GPU. The template attack matches the paper, and lining the traces up first makes it work at every shift in about 300 traces |
 | 4 | Anderson and Roth 2018, EMBER malware data | | Not started |
 
 ## Method for every paper
