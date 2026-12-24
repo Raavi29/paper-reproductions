@@ -1,6 +1,6 @@
 """Read RanSAP and turn each run into the paper's five features.
 
-RanSAP is about 45 GB unpacked, so nothing is copied into this repo. Get the
+RanSAP is large (the four parts used here are 32 GB), so nothing is copied into this repo. Get the
 part you need with a partial clone and point RANSAP_DIR at it:
 
     git clone --depth 1 --filter=blob:none --no-checkout \\

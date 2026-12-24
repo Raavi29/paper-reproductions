@@ -12,6 +12,14 @@ Newest first. One entry per working day: what was done, what surprised us, what 
 **Paper 2**
 - Downloaded the main RanSAP part (Windows 7, 250 GB SSD, 261 runs, 11 GB) and computed the five features.
 - Random Forest gets 0.959 mean F1 on 12 classes when single windows are split into folds, which is the paper's figure. Splitting whole runs drops it to 0.930.
+- Ran the harder tests: new ransomware builds, Windows Server 2008 R2 and BitLocker. All three land close to the paper.
+- One Random Forest of 10 trees moves a lot with its seed on BitLocker (0.239 to 0.398), so scores there are averages over 10 seeds.
+- Extension: read the RansomGuard sensor code and dropped the features it cannot see. Disk position turned out not to matter for a new Windows version.
+- Wrote the claims table and the report.
+
+**Next**
+- Compare the MalMem CSV with the official download.
+- Paper 3 (ASCAD).
 
 ## 2026-12-23
 

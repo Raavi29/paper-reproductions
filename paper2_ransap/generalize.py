@@ -46,8 +46,25 @@ def half_by_run(table):
     return table.iloc[train], table.iloc[test]
 
 
+def seed_range(train, test, cols, seeds=10):
+    """2-class F1 for 10 forests that differ only in their seed.
+
+    With 10 trees the luck of the draw matters, so a gap between two feature
+    sets only counts if it is bigger than this range.
+    """
+    scores = []
+    for seed in range(SEED, SEED + seeds):
+        model = forest().set_params(random_state=seed).fit(train[cols], train["class2"])
+        scores.append(f1_score(test["class2"], model.predict(test[cols]), average="macro"))
+    return {
+        "min": round(float(min(scores)), 3),
+        "mean": round(float(sum(scores) / seeds), 3),
+        "max": round(float(max(scores)), 3),
+    }
+
+
 def evaluate(train, test, cols):
-    out = {}
+    out = {"class2_f1_over_10_seeds": seed_range(train, test, cols)}
     for target in ("class2", "class12"):
         pred = forest().fit(train[cols], train[target]).predict(test[cols])
         truth = test[target]
