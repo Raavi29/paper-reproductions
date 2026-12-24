@@ -32,7 +32,7 @@ The dashed line in the chart is pure guessing. An attack has found the key byte 
 - **The paper's main claim mostly holds.** It says the CNN beats every other model on shifted traces. With shift 100 it does, clearly. With shift 50 it beats the MLP by far, but our template attack does slightly better than the CNN.
 - **The MLP collapses with any shift,** also as the paper says.
 
-We used the authors' published networks because their CNN has 66.7 million weights and needs a GPU to train. We did train the MLP ourselves, and it came out weaker than theirs: 3,901 and 3,328 traces with two random seeds, and not found with a third (rank 7.6). Theirs learned from all 50,000 traces and ours from 45,000. We do not know if that explains the gap. A CNN with every layer 4 times narrower never got past guessing.
+We used the authors' published networks because their CNN has 66.7 million weights and needs a GPU to train. We did train the MLP ourselves, and it came out weaker than theirs: 3,901 and 3,328 traces with two random seeds, and not found with a third (rank 7.6). Their code trains on all 50,000 traces, and we trained on 45,000. We do not know if that explains the gap. A CNN with every layer 4 times narrower never got past guessing.
 
 ## Extension: is a neural network needed for shifted traces?
 
