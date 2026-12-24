@@ -1,0 +1,35 @@
+{
+  "desync0": {
+    "pca_components": 10,
+    "traces_needed": 347,
+    "mean_rank": {
+      "100": 9.72,
+      "500": 0.26,
+      "1000": 0.0,
+      "2000": 0.0
+    },
+    "accuracy": 0.0071
+  },
+  "desync50": {
+    "pca_components": 50,
+    "traces_needed": null,
+    "mean_rank": {
+      "100": 90.04,
+      "500": 41.28,
+      "1000": 17.55,
+      "2000": 6.56
+    },
+    "accuracy": 0.0035
+  },
+  "desync100": {
+    "pca_components": 50,
+    "traces_needed": null,
+    "mean_rank": {
+      "100": 123.34,
+      "500": 98.58,
+      "1000": 82.52,
+      "2000": 62.65
+    },
+    "accuracy": 0.0045
+  }
+}

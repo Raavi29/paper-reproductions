@@ -1,0 +1,68 @@
+{
+  "desync0": {
+    "as_is": {
+      "traces_needed": 347,
+      "mean_rank": {
+        "100": 9.72,
+        "500": 0.26,
+        "1000": 0.0,
+        "2000": 0.0
+      },
+      "accuracy": 0.0071
+    }
+  },
+  "desync50": {
+    "as_is": {
+      "traces_needed": null,
+      "mean_rank": {
+        "100": 134.61,
+        "500": 144.79,
+        "1000": 146.01,
+        "2000": 151.57
+      },
+      "accuracy": 0.0045
+    },
+    "alignment": {
+      "exactly_right": 0.7189,
+      "within_2_samples": 1.0,
+      "samples_left": 650
+    },
+    "realigned": {
+      "traces_needed": 308,
+      "mean_rank": {
+        "100": 7.25,
+        "500": 0.17,
+        "1000": 0.0,
+        "2000": 0.0
+      },
+      "accuracy": 0.0062
+    }
+  },
+  "desync100": {
+    "as_is": {
+      "traces_needed": null,
+      "mean_rank": {
+        "100": 129.09,
+        "500": 125.26,
+        "1000": 129.42,
+        "2000": 110.42
+      },
+      "accuracy": 0.0043
+    },
+    "alignment": {
+      "exactly_right": 0.735,
+      "within_2_samples": 1.0,
+      "samples_left": 599
+    },
+    "realigned": {
+      "traces_needed": 307,
+      "mean_rank": {
+        "100": 7.43,
+        "500": 0.24,
+        "1000": 0.0,
+        "2000": 0.0
+      },
+      "accuracy": 0.0065
+    }
+  }
+}
