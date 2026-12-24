@@ -1,0 +1,73 @@
+{
+  "profiling": {
+    "traces": 50000,
+    "samples_per_trace": 700,
+    "different_keys": 1,
+    "labels_equal_sbox_output": true,
+    "traces_per_label_min_max": [
+      154,
+      244
+    ]
+  },
+  "attack": {
+    "traces": 10000,
+    "samples_per_trace": 700,
+    "different_keys": 1,
+    "labels_equal_sbox_output": true,
+    "traces_per_label_min_max": [
+      23,
+      63
+    ]
+  },
+  "same_key_in_both_parts": true,
+  "max_snr": {
+    "shuffled_labels (nothing to find)": 0.0061,
+    "sbox_output (the label)": 0.0061,
+    "sbox_output xor mask byte 0": 6.2871,
+    "mask byte 0 alone": 1.2735
+  },
+  "all_masked_snr": {
+    "0": 6.2871,
+    "1": 0.0066,
+    "2": 0.0065,
+    "3": 0.0063,
+    "4": 0.0063,
+    "5": 0.006,
+    "6": 0.006,
+    "7": 0.0062,
+    "8": 0.0063,
+    "9": 0.0061,
+    "10": 0.0065,
+    "11": 0.0062,
+    "12": 0.0066,
+    "13": 0.0069,
+    "14": 0.0101,
+    "15": 0.763
+  },
+  "all_mask_snr": {
+    "0": 1.2735,
+    "1": 0.0065,
+    "2": 0.0063,
+    "3": 0.0064,
+    "4": 0.0063,
+    "5": 0.0062,
+    "6": 0.0061,
+    "7": 0.0062,
+    "8": 0.0065,
+    "9": 0.0067,
+    "10": 0.0064,
+    "11": 0.0061,
+    "12": 0.0069,
+    "13": 0.0067,
+    "14": 0.3997,
+    "15": 0.3314
+  },
+  "desync50": {
+    "largest_shift": 49,
+    "largest_error_after_moving_back": 0
+  },
+  "desync100": {
+    "largest_shift": 99,
+    "largest_error_after_moving_back": 0
+  }
+}
