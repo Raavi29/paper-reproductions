@@ -47,6 +47,12 @@ Newest first. One entry per working day: what was done, what surprised us, what 
 - Our own training of the smallest one failed 4 times out of 4 with their learning rate, and worked 3 times out of 5 with a lower one.
 - Extension: lined up the shifted traces and gave them to the smallest network. 107 and 115 traces, better than the networks made for those shifts. The first try failed because the gaps were filled with a repeated value. The average trace works.
 
+**Paper 9**
+- Used the session files from a public re-implementation. The normal session counts are the paper's.
+- Six training runs (10 and 100 rounds, three seeds each): F1 0.83 to 0.96. The paper reports 0.96, and its own counts give 0.953.
+- Extension: five counting rules. "Some key occurs more or less often than ever before" gets F1 0.987 and ignores the order of the lines.
+- Found out that Landauer et al. (2023) already showed the same kind of thing, so the report says so.
+
 **Next**
 - Compare the MalMem CSV with the official download.
 - Paper 4 (EMBER, 2017 data only).

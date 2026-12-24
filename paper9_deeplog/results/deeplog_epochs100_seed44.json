@@ -1,0 +1,63 @@
+{
+  "seed": 44,
+  "epochs": 100,
+  "last_training_loss": 0.1935,
+  "by_guesses": {
+    "5": {
+      "false_alarms": 2131,
+      "missed": 34,
+      "precision": 0.8875,
+      "recall": 0.998,
+      "f1": 0.9395
+    },
+    "6": {
+      "false_alarms": 1479,
+      "missed": 35,
+      "precision": 0.9191,
+      "recall": 0.9979,
+      "f1": 0.9569
+    },
+    "7": {
+      "false_alarms": 1085,
+      "missed": 2983,
+      "precision": 0.9274,
+      "recall": 0.8228,
+      "f1": 0.872
+    },
+    "8": {
+      "false_alarms": 721,
+      "missed": 2996,
+      "precision": 0.9505,
+      "recall": 0.8221,
+      "f1": 0.8816
+    },
+    "9": {
+      "false_alarms": 574,
+      "missed": 3761,
+      "precision": 0.958,
+      "recall": 0.7766,
+      "f1": 0.8578
+    },
+    "10": {
+      "false_alarms": 527,
+      "missed": 4037,
+      "precision": 0.9605,
+      "recall": 0.7602,
+      "f1": 0.8487
+    },
+    "11": {
+      "false_alarms": 512,
+      "missed": 4259,
+      "precision": 0.9609,
+      "recall": 0.7471,
+      "f1": 0.8406
+    },
+    "12": {
+      "false_alarms": 473,
+      "missed": 4348,
+      "precision": 0.9635,
+      "recall": 0.7418,
+      "f1": 0.8382
+    }
+  }
+}
