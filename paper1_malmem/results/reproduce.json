@@ -1,0 +1,152 @@
+{
+  "RF": {
+    "paper": {
+      "precision": 0.98,
+      "recall": 0.97,
+      "f1": 0.97,
+      "accuracy": 0.97
+    },
+    "ours": {
+      "accuracy": 0.9999,
+      "precision": 0.9999,
+      "recall": 0.9999,
+      "f1": 0.9999
+    },
+    "ms_per_row": 0.0049
+  },
+  "NB": {
+    "paper": {
+      "precision": 0.92,
+      "recall": 0.92,
+      "f1": 0.92,
+      "accuracy": 0.92
+    },
+    "ours": {
+      "accuracy": 0.9917,
+      "precision": 0.9918,
+      "recall": 0.9917,
+      "f1": 0.9917
+    },
+    "ms_per_row": 0.001
+  },
+  "DT": {
+    "paper": {
+      "precision": 0.97,
+      "recall": 0.97,
+      "f1": 0.97,
+      "accuracy": 0.97
+    },
+    "ours": {
+      "accuracy": 0.9998,
+      "precision": 0.9998,
+      "recall": 0.9998,
+      "f1": 0.9998
+    },
+    "ms_per_row": 0.0004
+  },
+  "KNN": {
+    "paper": {
+      "precision": 0.95,
+      "recall": 0.95,
+      "f1": 0.95,
+      "accuracy": 0.95
+    },
+    "ours": {
+      "accuracy": 0.9989,
+      "precision": 0.9989,
+      "recall": 0.9989,
+      "f1": 0.9989
+    },
+    "ms_per_row": 0.0888
+  },
+  "SVM": {
+    "paper": {
+      "precision": 0.91,
+      "recall": 0.9,
+      "f1": 0.9,
+      "accuracy": 0.9
+    },
+    "ours": {
+      "accuracy": 0.9853,
+      "precision": 0.9855,
+      "recall": 0.9853,
+      "f1": 0.9853
+    },
+    "ms_per_row": 0.2158
+  },
+  "LP": {
+    "paper": {
+      "precision": 0.61,
+      "recall": 0.59,
+      "f1": 0.53,
+      "accuracy": 0.6
+    },
+    "ours": {
+      "accuracy": 0.9889,
+      "precision": 0.989,
+      "recall": 0.9889,
+      "f1": 0.9889
+    },
+    "ms_per_row": 0.0004
+  },
+  "NB+LP+DT -> SVM": {
+    "paper": {
+      "precision": 0.96,
+      "recall": 0.95,
+      "f1": 0.95,
+      "accuracy": 0.95
+    },
+    "ours": {
+      "accuracy": 0.9928,
+      "precision": 0.9928,
+      "recall": 0.9928,
+      "f1": 0.9928
+    },
+    "ms_per_row": 0.1904
+  },
+  "SVM+LP+DT -> KNN": {
+    "paper": {
+      "precision": 0.97,
+      "recall": 0.96,
+      "f1": 0.96,
+      "accuracy": 0.96
+    },
+    "ours": {
+      "accuracy": 0.9904,
+      "precision": 0.9904,
+      "recall": 0.9904,
+      "f1": 0.9904
+    },
+    "ms_per_row": 0.2052
+  },
+  "NB+LP+RF -> LR": {
+    "paper": {
+      "precision": 0.98,
+      "recall": 0.97,
+      "f1": 0.97,
+      "accuracy": 0.97
+    },
+    "ours": {
+      "accuracy": 0.9889,
+      "precision": 0.989,
+      "recall": 0.9889,
+      "f1": 0.9889
+    },
+    "ms_per_row": 0.0098
+  },
+  "NB+RF+DT -> LR": {
+    "paper": {
+      "precision": 0.99,
+      "recall": 0.99,
+      "f1": 0.99,
+      "accuracy": 0.99
+    },
+    "ours": {
+      "accuracy": 0.9999,
+      "precision": 0.9999,
+      "recall": 0.9999,
+      "f1": 0.9999
+    },
+    "ms_per_row": 0.0069
+  }
+}
