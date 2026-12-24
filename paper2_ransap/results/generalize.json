@@ -1,0 +1,81 @@
+{
+  "halves": {
+    "train_runs": 130,
+    "test_runs": 131,
+    "all_five": {
+      "class2": {
+        "macro_f1": 0.983,
+        "ransomware_recall": 0.996,
+        "ransomware_precision": 0.991,
+        "false_alarm_rate": 0.038
+      },
+      "class12": {
+        "macro_f1": 0.931,
+        "recall_per_class": {
+          "AESCrypt": 0.938,
+          "Cerber": 0.988,
+          "Darkside": 0.991,
+          "Excel": 0.981,
+          "Firefox": 0.864,
+          "GandCrab4": 0.822,
+          "Ryuk": 0.797,
+          "SDelete": 1.0,
+          "Sodinokibi": 0.879,
+          "TeslaCrypt": 0.999,
+          "WannaCry": 0.919,
+          "Zip": 0.996
+        }
+      }
+    },
+    "user_space": {
+      "class2": {
+        "macro_f1": 0.969,
+        "ransomware_recall": 0.991,
+        "ransomware_precision": 0.985,
+        "false_alarm_rate": 0.061
+      },
+      "class12": {
+        "macro_f1": 0.893,
+        "recall_per_class": {
+          "AESCrypt": 0.944,
+          "Cerber": 0.922,
+          "Darkside": 0.988,
+          "Excel": 0.984,
+          "Firefox": 0.84,
+          "GandCrab4": 0.815,
+          "Ryuk": 0.698,
+          "SDelete": 1.0,
+          "Sodinokibi": 0.765,
+          "TeslaCrypt": 0.949,
+          "WannaCry": 0.915,
+          "Zip": 0.977
+        }
+      }
+    },
+    "ransomguard_today": {
+      "class2": {
+        "macro_f1": 0.941,
+        "ransomware_recall": 0.973,
+        "ransomware_precision": 0.979,
+        "false_alarm_rate": 0.083
+      },
+      "class12": {
+        "macro_f1": 0.809,
+        "recall_per_class": {
+          "AESCrypt": 0.948,
+          "Cerber": 0.89,
+          "Darkside": 0.979,
+          "Excel": 0.94,
+          "Firefox": 0.731,
+          "GandCrab4": 0.631,
+          "Ryuk": 0.51,
+          "SDelete": 1.0,
+          "Sodinokibi": 0.667,
+          "TeslaCrypt": 0.823,
+          "WannaCry": 0.765,
+          "Zip": 0.99
+        }
+      }
+    }
+  }
+}

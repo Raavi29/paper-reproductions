@@ -1,0 +1,44 @@
+{
+  "random_forest": {
+    "class26": {
+      "windows_split": 0.731,
+      "runs_split": 0.702
+    },
+    "class12": {
+      "windows_split": 0.959,
+      "runs_split": 0.93
+    },
+    "class2": {
+      "windows_split": 0.987,
+      "runs_split": 0.978
+    }
+  },
+  "knn_scaled": {
+    "class26": {
+      "windows_split": 0.773,
+      "runs_split": 0.736
+    },
+    "class12": {
+      "windows_split": 0.932,
+      "runs_split": 0.9
+    },
+    "class2": {
+      "windows_split": 0.976,
+      "runs_split": 0.964
+    }
+  },
+  "svm_scaled": {
+    "class26": {
+      "windows_split": 0.642,
+      "runs_split": 0.626
+    },
+    "class12": {
+      "windows_split": 0.855,
+      "runs_split": 0.842
+    },
+    "class2": {
+      "windows_split": 0.967,
+      "runs_split": 0.967
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "Ransomware-Ako": {
+    "rows": 2000,
+    "stack": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0003
+    },
+    "random_forest": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "one_question": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0041
+    }
+  },
+  "Ransomware-Conti": {
+    "rows": 1988,
+    "stack": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "random_forest": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "one_question": {
+      "caught": 0.997,
+      "false_alarm_rate": 0.0041
+    }
+  },
+  "Ransomware-Maze": {
+    "rows": 1958,
+    "stack": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "random_forest": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "one_question": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0041
+    }
+  },
+  "Ransomware-Pysa": {
+    "rows": 1717,
+    "stack": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "random_forest": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "one_question": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0041
+    }
+  },
+  "Ransomware-Shade": {
+    "rows": 2128,
+    "stack": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "random_forest": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "one_question": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0041
+    }
+  },
+  "Spyware-180solutions": {
+    "rows": 2000,
+    "stack": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "random_forest": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "one_question": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0041
+    }
+  },
+  "Spyware-CWS": {
+    "rows": 2000,
+    "stack": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0003
+    },
+    "random_forest": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "one_question": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0041
+    }
+  },
+  "Spyware-Gator": {
+    "rows": 2200,
+    "stack": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "random_forest": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "one_question": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0041
+    }
+  },
+  "Spyware-TIBS": {
+    "rows": 1410,
+    "stack": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "random_forest": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "one_question": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0041
+    }
+  },
+  "Spyware-Transponder": {
+    "rows": 2410,
+    "stack": {
+      "caught": 0.9751,
+      "false_alarm_rate": 0.0
+    },
+    "random_forest": {
+      "caught": 0.9751,
+      "false_alarm_rate": 0.0002
+    },
+    "one_question": {
+      "caught": 0.9751,
+      "false_alarm_rate": 0.0041
+    }
+  },
+  "Trojan-Emotet": {
+    "rows": 1967,
+    "stack": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "random_forest": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "one_question": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0041
+    }
+  },
+  "Trojan-Reconyc": {
+    "rows": 1570,
+    "stack": {
+      "caught": 0.9962,
+      "false_alarm_rate": 0.0002
+    },
+    "random_forest": {
+      "caught": 0.9955,
+      "false_alarm_rate": 0.0002
+    },
+    "one_question": {
+      "caught": 0.9943,
+      "false_alarm_rate": 0.0041
+    }
+  },
+  "Trojan-Refroso": {
+    "rows": 2000,
+    "stack": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0003
+    },
+    "random_forest": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "one_question": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0041
+    }
+  },
+  "Trojan-Scar": {
+    "rows": 2000,
+    "stack": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0005
+    },
+    "random_forest": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "one_question": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0041
+    }
+  },
+  "Trojan-Zeus": {
+    "rows": 1950,
+    "stack": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0005
+    },
+    "random_forest": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0002
+    },
+    "one_question": {
+      "caught": 1.0,
+      "false_alarm_rate": 0.0041
+    }
+  }
+}

@@ -1,0 +1,32 @@
+# Paper reproductions
+
+Rebuilding published results in security and forensics machine learning, on public data only. Each paper gets its own folder.
+
+| # | Paper | Folder | Status |
+|---|---|---|---|
+| 1 | Carrier et al. 2022, malware detection from memory dumps | [paper1_malmem](paper1_malmem/README.md) | Done. 99.99% against the paper's 99.00%, but one yes/no question gets 99.62% |
+| 2 | Hirano et al. 2022, RanSAP ransomware disk access patterns | [paper2_ransap](paper2_ransap/README.md) | Baseline done on one of the four disks |
+| 3 | Prouff et al. 2018, ASCAD side-channel analysis | | Not started |
+| 4 | Anderson and Roth 2018, EMBER malware data | | Not started |
+
+## Method for every paper
+
+1. Read it three times: first for the idea, then for the method, then for what it leaves out.
+2. Write a claims table (`claims.md`): each claim, where it is in the paper, what we found.
+3. Get the data and check it before training anything.
+4. Run a simple baseline.
+5. Rebuild the paper's main result.
+6. Add one extension the paper did not do.
+7. Write a one-page report (`README.md` in the folder).
+
+Rules: public datasets only, `SEED = 42` everywhere, exact package versions, and UNKNOWN when a paper does not say something.
+
+## Setup
+
+```
+python3.12 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python -m pytest
+```
+
+Run every script from this folder, for example `.venv/bin/python -m paper1_malmem.baseline`. Data is downloaded, not stored here. What was done and when is in [LOG.md](LOG.md).
