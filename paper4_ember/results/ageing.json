@@ -1,0 +1,254 @@
+{
+  "2017-03": {
+    "limit": 0.903,
+    "after": {
+      "all": {
+        "false_alarms": 0.00158,
+        "caught": 0.8818
+      },
+      "2017-05": {
+        "false_alarms": 0.00157,
+        "caught": 0.9424,
+        "caught_with_limit_from_this_month": 0.9347
+      },
+      "2017-06": {
+        "false_alarms": 0.0043,
+        "caught": 0.8417,
+        "caught_with_limit_from_this_month": 0.7409
+      },
+      "2017-07": {
+        "false_alarms": 0.00329,
+        "caught": 0.8659,
+        "caught_with_limit_from_this_month": 0.746
+      },
+      "2017-08": {
+        "false_alarms": 0.0004,
+        "caught": 0.8204,
+        "caught_with_limit_from_this_month": 0.8387
+      },
+      "2017-09": {
+        "false_alarms": 0.00102,
+        "caught": 0.9087,
+        "caught_with_limit_from_this_month": 0.8902
+      },
+      "2017-10": {
+        "false_alarms": 0.00068,
+        "caught": 0.9178,
+        "caught_with_limit_from_this_month": 0.9252
+      },
+      "2017-11": {
+        "false_alarms": 0.00165,
+        "caught": 0.8354,
+        "caught_with_limit_from_this_month": 0.8035
+      },
+      "2017-12": {
+        "false_alarms": 0.00033,
+        "caught": 0.892,
+        "caught_with_limit_from_this_month": 0.9281
+      }
+    }
+  },
+  "2017-04": {
+    "limit": 0.936,
+    "after": {
+      "all": {
+        "false_alarms": 0.00105,
+        "caught": 0.8544
+      },
+      "2017-06": {
+        "false_alarms": 0.00305,
+        "caught": 0.8203,
+        "caught_with_limit_from_this_month": 0.7535
+      },
+      "2017-07": {
+        "false_alarms": 0.00212,
+        "caught": 0.8477,
+        "caught_with_limit_from_this_month": 0.7929
+      },
+      "2017-08": {
+        "false_alarms": 0.0003,
+        "caught": 0.8022,
+        "caught_with_limit_from_this_month": 0.8364
+      },
+      "2017-09": {
+        "false_alarms": 0.00063,
+        "caught": 0.8974,
+        "caught_with_limit_from_this_month": 0.9139
+      },
+      "2017-10": {
+        "false_alarms": 0.00048,
+        "caught": 0.9094,
+        "caught_with_limit_from_this_month": 0.9342
+      },
+      "2017-11": {
+        "false_alarms": 0.00111,
+        "caught": 0.8199,
+        "caught_with_limit_from_this_month": 0.8079
+      },
+      "2017-12": {
+        "false_alarms": 0.00015,
+        "caught": 0.8765,
+        "caught_with_limit_from_this_month": 0.9444
+      }
+    }
+  },
+  "2017-05": {
+    "limit": 0.963,
+    "after": {
+      "all": {
+        "false_alarms": 0.00027,
+        "caught": 0.7318
+      },
+      "2017-07": {
+        "false_alarms": 0.00081,
+        "caught": 0.781,
+        "caught_with_limit_from_this_month": 0.801
+      },
+      "2017-08": {
+        "false_alarms": 5e-05,
+        "caught": 0.7411,
+        "caught_with_limit_from_this_month": 0.833
+      },
+      "2017-09": {
+        "false_alarms": 0.00034,
+        "caught": 0.8127,
+        "caught_with_limit_from_this_month": 0.9133
+      },
+      "2017-10": {
+        "false_alarms": 0.00017,
+        "caught": 0.8104,
+        "caught_with_limit_from_this_month": 0.9395
+      },
+      "2017-11": {
+        "false_alarms": 0.00026,
+        "caught": 0.6739,
+        "caught_with_limit_from_this_month": 0.8306
+      },
+      "2017-12": {
+        "false_alarms": 3e-05,
+        "caught": 0.6585,
+        "caught_with_limit_from_this_month": 0.9521
+      }
+    }
+  },
+  "2017-06": {
+    "limit": 0.944,
+    "after": {
+      "all": {
+        "false_alarms": 0.00028,
+        "caught": 0.779
+      },
+      "2017-08": {
+        "false_alarms": 0.0003,
+        "caught": 0.7849,
+        "caught_with_limit_from_this_month": 0.851
+      },
+      "2017-09": {
+        "false_alarms": 0.00034,
+        "caught": 0.8392,
+        "caught_with_limit_from_this_month": 0.9217
+      },
+      "2017-10": {
+        "false_alarms": 0.00024,
+        "caught": 0.8536,
+        "caught_with_limit_from_this_month": 0.9481
+      },
+      "2017-11": {
+        "false_alarms": 0.0004,
+        "caught": 0.7507,
+        "caught_with_limit_from_this_month": 0.875
+      },
+      "2017-12": {
+        "false_alarms": 0.0001,
+        "caught": 0.7221,
+        "caught_with_limit_from_this_month": 0.9553
+      }
+    }
+  },
+  "2017-07": {
+    "limit": 0.864,
+    "after": {
+      "all": {
+        "false_alarms": 0.00091,
+        "caught": 0.925
+      },
+      "2017-09": {
+        "false_alarms": 0.00092,
+        "caught": 0.9316,
+        "caught_with_limit_from_this_month": 0.9337
+      },
+      "2017-10": {
+        "false_alarms": 0.00051,
+        "caught": 0.9427,
+        "caught_with_limit_from_this_month": 0.9573
+      },
+      "2017-11": {
+        "false_alarms": 0.00147,
+        "caught": 0.8999,
+        "caught_with_limit_from_this_month": 0.8811
+      },
+      "2017-12": {
+        "false_alarms": 0.00033,
+        "caught": 0.9369,
+        "caught_with_limit_from_this_month": 0.9623
+      }
+    }
+  },
+  "2017-08": {
+    "limit": 0.877,
+    "after": {
+      "all": {
+        "false_alarms": 0.00102,
+        "caught": 0.9235
+      },
+      "2017-10": {
+        "false_alarms": 0.00058,
+        "caught": 0.9525,
+        "caught_with_limit_from_this_month": 0.9613
+      },
+      "2017-11": {
+        "false_alarms": 0.00159,
+        "caught": 0.9003,
+        "caught_with_limit_from_this_month": 0.8728
+      },
+      "2017-12": {
+        "false_alarms": 0.00048,
+        "caught": 0.9307,
+        "caught_with_limit_from_this_month": 0.9599
+      }
+    }
+  },
+  "2017-09": {
+    "limit": 0.835,
+    "after": {
+      "all": {
+        "false_alarms": 0.00176,
+        "caught": 0.9375
+      },
+      "2017-11": {
+        "false_alarms": 0.00251,
+        "caught": 0.9212,
+        "caught_with_limit_from_this_month": 0.8796
+      },
+      "2017-12": {
+        "false_alarms": 0.00061,
+        "caught": 0.955,
+        "caught_with_limit_from_this_month": 0.9659
+      }
+    }
+  },
+  "2017-10": {
+    "limit": 0.912,
+    "after": {
+      "all": {
+        "false_alarms": 0.00025,
+        "caught": 0.936
+      },
+      "2017-12": {
+        "false_alarms": 0.00025,
+        "caught": 0.936,
+        "caught_with_limit_from_this_month": 0.97
+      }
+    }
+  }
+}

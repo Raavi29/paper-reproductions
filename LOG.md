@@ -2,6 +2,21 @@
 
 Newest first. One entry per working day: what was done, what surprised us, what is next.
 
+## 2026-12-25
+
+**Paper 6**
+- We had worked out from the published scores how the labels must look. Compared that with the official file from UCI: all 764,137 labels are identical.
+
+**Paper 4**
+- Downloaded the 2017 release and checked its SHA-256. The model the authors trained is in the archive.
+- Rewrote the feature code to handle 500 files at once. Checked it against the authors' code on 500 files: identical. All 800,000 labelled files take about a minute.
+- The authors' model gives the numbers in the paper. So does our own training.
+- The best single question is "is it a library?". It is right for 78.5% of the test files, so looked at false alarms per kind of file: 0.01% for libraries, 0.39% for programs.
+- The limit in the paper is exactly the 0.1% point on the test files. Extension: pick it on the month before, with 8 trainings. False alarms then swing between 0.03% and 0.31%.
+
+**Next**
+- Compare the MalMem CSV with the official download, which needs a web form.
+
 ## 2026-12-24
 
 **Paper 1**
@@ -39,7 +54,6 @@ Newest first. One entry per working day: what was done, what surprised us, what 
 - Their code gives 100 features, the paper says 115.
 - Got the numbers of the 2022 re-test (Arp et al.) for Kitsune and for the simple packet count.
 - Looked at what Kitsune misses. It is mostly normal traffic from other devices, which goes on at the same rate after the infection. With better labels Kitsune beats the packet count, and a rule that counts addresses per sender does as well as Kitsune.
-- We first worked out from the published scores how the labels must look. Then compared that with the official file from UCI: all 764,137 labels are identical.
 
 **Paper 7**
 - The full paper is behind a bot check, so worked from the abstract, the authors' code and papers that quote it.
@@ -57,10 +71,6 @@ Newest first. One entry per working day: what was done, what surprised us, what 
 - Six training runs (10 and 100 rounds, three seeds each): F1 0.83 to 0.96. The paper reports 0.96, and its own counts give 0.953.
 - Extension: five counting rules. "Some key occurs more or less often than ever before" gets F1 0.987 and ignores the order of the lines.
 - Found out that Landauer et al. (2023) already showed the same kind of thing, so the report says so.
-
-**Next**
-- Compare the MalMem CSV with the official download.
-- Paper 4 (EMBER, 2017 data only). The data is at ember.elastic.co, which we could not reach yet.
 
 ## 2026-12-23
 

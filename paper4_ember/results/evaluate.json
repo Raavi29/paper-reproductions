@@ -1,0 +1,86 @@
+{
+  "one_question": {
+    "column": 637,
+    "border": -0.5,
+    "accuracy": 0.7854,
+    "false_alarms": 0.2335,
+    "caught": 0.8043
+  },
+  "ten_general_facts": {
+    "auc": 0.97825,
+    "caught_at_0.1%": 0.5862,
+    "limit_at_0.1%": 0.935,
+    "caught_at_1%": 0.7642,
+    "limit_at_1%": 0.791
+  },
+  "authors": {
+    "auc": 0.99911,
+    "caught_at_0.1%": 0.93,
+    "limit_at_0.1%": 0.871,
+    "caught_at_1%": 0.9817,
+    "limit_at_1%": 0.528,
+    "at_paper_limit": {
+      "false_alarms": 0.00099,
+      "caught": 0.9299
+    },
+    "at_paper_limit_by_month": {
+      "2017-11": [
+        0.00149,
+        0.90958
+      ],
+      "2017-12": [
+        0.00023,
+        0.95162
+      ]
+    },
+    "by_type": {
+      "libraries": {
+        "good": 76650,
+        "malicious": 19572,
+        "false_alarms": 0.00013,
+        "caught": 0.91937
+      },
+      "programs": {
+        "good": 23350,
+        "malicious": 80428,
+        "false_alarms": 0.00385,
+        "caught": 0.93262
+      }
+    }
+  },
+  "ours": {
+    "auc": 0.99914,
+    "caught_at_0.1%": 0.9264,
+    "limit_at_0.1%": 0.88,
+    "caught_at_1%": 0.9825,
+    "limit_at_1%": 0.525,
+    "at_paper_limit": {
+      "false_alarms": 0.00116,
+      "caught": 0.929
+    },
+    "at_paper_limit_by_month": {
+      "2017-11": [
+        0.00167,
+        0.90935
+      ],
+      "2017-12": [
+        0.00038,
+        0.95
+      ]
+    },
+    "by_type": {
+      "libraries": {
+        "good": 76650,
+        "malicious": 19572,
+        "false_alarms": 0.0001,
+        "caught": 0.91845
+      },
+      "programs": {
+        "good": 23350,
+        "malicious": 80428,
+        "false_alarms": 0.00394,
+        "caught": 0.92835
+      }
+    }
+  }
+}
