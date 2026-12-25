@@ -39,7 +39,7 @@ Newest first. One entry per working day: what was done, what surprised us, what 
 - Their code gives 100 features, the paper says 115.
 - Got the numbers of the 2022 re-test (Arp et al.) for Kitsune and for the simple packet count.
 - Looked at what Kitsune misses. It is mostly normal traffic from other devices, which goes on at the same rate after the infection. With better labels Kitsune beats the packet count, and a rule that counts addresses per sender does as well as Kitsune.
-- Still to do: compare our reading of the labels with the official file.
+- We first worked out from the published scores how the labels must look. Then compared that with the official file from UCI: all 764,137 labels are identical.
 
 **Paper 7**
 - The full paper is behind a bot check, so worked from the abstract, the authors' code and papers that quote it.
@@ -60,7 +60,6 @@ Newest first. One entry per working day: what was done, what surprised us, what 
 
 **Next**
 - Compare the MalMem CSV with the official download.
-- Compare our labels for Paper 6 with the official file at archive.ics.uci.edu.
 - Paper 4 (EMBER, 2017 data only). The data is at ember.elastic.co, which we could not reach yet.
 
 ## 2026-12-23

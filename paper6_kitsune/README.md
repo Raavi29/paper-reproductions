@@ -29,7 +29,7 @@ Mostly normal traffic with the wrong label.
 
 ![Packets per minute from the infected camera and from all other devices](results/traffic.png)
 
-These results only come out if every packet after the infection counts as attack. But the other devices never stop. They send 1,403 packets a minute before the infection and 1,417 after it. Arp et al. write that "all benign activity seems to halt as the attack commences". In the capture it does not. It only halts in the labels.
+The [official label file](https://archive.ics.uci.edu/dataset/516/kitsune+network+attack+dataset) marks every packet after the infection as attack, all 642,516 of them. But the other devices never stop. They send 1,403 packets a minute before the infection and 1,417 after it. Arp et al. write that "all benign activity seems to halt as the attack commences". In the capture it does not. It only halts in the labels.
 
 So we split the packets by who sent them. The table shows how many packets of each kind raise an alarm, with limits set before the attack.
 
@@ -54,7 +54,6 @@ Both good detectors find only about half of the Telnet packets, and that is the 
 
 ## Limits of this reproduction
 
-- We could not download the official label file yet. The published numbers come out right with our reading of it, but we still have to compare the two.
 - Our better labels are a rule, not the truth: the infected device takes part, and the conversation is new. The camera's usual traffic after the infection could be good or bad, so we left those 12,327 packets out of the AUC.
 - Kitsune's loudest alarms are about 180 ordinary DNS packets. At 0.1% false alarms with better labels, those alone push its catch rate to zero. At 1% it catches 98.5%.
 - This is one of the paper's nine captures, with one attack and one infected device.
@@ -66,7 +65,7 @@ The authors' Python code needs hours for this file, so the feature code is a rew
 `features.py` and `kitnet.py` follow the authors' code, and `tests/kitsune_first_packets.npz` holds the first 300 packets of their capture. Both are used under their MIT licence, which is in [LICENSE-Kitsune.txt](LICENSE-Kitsune.txt).
 
 ```
-python -m paper6_kitsune.data        # 9 MB zip from the authors' repository
+python -m paper6_kitsune.data        # 9 MB zip from the authors' repository, and the official labels
 python -m paper6_kitsune.detect      # about 1 minute
 python -m paper6_kitsune.evaluate    # about 10 seconds
 python -m paper6_kitsune.plot
