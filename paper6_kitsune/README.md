@@ -63,6 +63,8 @@ Both good detectors find only about half of the Telnet packets, and that is the 
 
 The authors' Python code needs hours for this file, so the feature code is a rewrite that gives the same numbers (a test checks that).
 
+`features.py` and `kitnet.py` follow the authors' code, and `tests/kitsune_first_packets.npz` holds the first 300 packets of their capture. Both are used under their MIT licence, which is in [LICENSE-Kitsune.txt](LICENSE-Kitsune.txt).
+
 ```
 python -m paper6_kitsune.data        # 9 MB zip from the authors' repository
 python -m paper6_kitsune.detect      # about 1 minute
